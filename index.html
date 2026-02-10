@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Ardent OOC — Abby</title>
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="abbyOverlay" role="dialog" aria-modal="true" aria-label="Abby profile overlay">
+  <div class="overlay-box">
+    <div class="overlay-header">
+      <h1 class="overlay-title"><span class="icon-user">👤</span> Out of Character Profile</h1>
+      <button id="closeAbbyOverlay" type="button" aria-label="Close profile overlay">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+    
+    <div class="profile-card">
+      <div class="profile-avatar-wrap">
+        <img src="https://www.ardently.org/uploads/avatars/avatar_5697.jpg?dateline=1729860592" alt="Abby avatar" class="profile-avatar">
+      </div>
+      <div class="profile-details">
+        <h2 class="profile-name">Abby <span class="profile-badge">she/her</span></h2>
+        <div class="profile-stats">
+          <a href="search.php?action=finduser&amp;uid=5697" class="stat-link"><span class="icon-posts">📝</span> 0 posts</a>
+          <span class="stat-sep">·</span>
+          <a href="/search.php?action=do_search&amp;keywords=&amp;matchusername=1&amp;author=Abby&amp;showresults=threads&amp;postthread=1" class="stat-link"><span class="icon-threads">📚</span> view threads</a>
+        </div>
+        <a href="private.php?action=send&uid=5697" class="message-button">
+          <span>💬</span> Message Me
+        </a>
+      </div>
+    </div>
+
+    <div class="content-flex">
+      <div class="content-column profile-column">
+        <section class="card info-section">
+          <h3 class="section-title"><span class="icon-info">ℹ️</span> About Me</h3>
+          <div class="info-content">
+            
+                I’m a stay at home social worker/writer who loves to read and write! <br>
+                If you’d like to write with one of my kids, just drop me a message on site. </p>
+            <p><strong>Health Note:</strong> I may have health-related needs that affect reply speed. Thanks for your patience. <span aria-label="heart" title="heart">♡</span></p>
+          </div>
+        </section>
+
+        <section class="card info-section">
+          <h3 class="section-title"><span class="icon-contact">🌐</span> Contact &amp; Commissions</h3>
+          <div class="info-content contact-links">
+            <a href="https://www.deviantart.com/unwieldinganarchy" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="link-icon">🎨</span> DeviantArt
+            </a>
+            <a href="https://ko-fi.com/abheee" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="link-icon">☕</span> Ko-fi Commissions
+            </a>
+            <a href="https://lorepository.com/users/uzxtro-abby" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="link-icon">📚</span> Lorepository
+            </a>
+          </div>
+        </section>
+
+        <section class="card info-section">
+          <h3 class="section-title"><span class="icon-char">🐺</span> My Characters</h3>
+          <div class="character-grid">
+            <a href="https://yourprofile.link" target="_blank" rel="noopener noreferrer" class="character-thumb">
+              <img src="https://www.ardently.org/uploads/avatars/avatar_5697.jpg?dateline=1729860592" alt="Character avatar">
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="column-divider"></div>
+
+      <div class="content-column prefs-column">
+        <section class="card info-section">
+            
+          <h3 class="section-title"><span class="icon-prefs">⚙️</span> Roleplay Preferences</h3>
+          <center><img src="https://rpgrating.com/ratings/333.png" alt="Special section image" class="centered-image">
+           <p> <span class="profile-rating">This is the <strong>standard</strong></strong></span> — Characters' views/actions do <em>not</em> reflect my own.</p>
+       </center> 
+    <br> <br> <br> <br>
+    </section>
+          <div class="preference-item">
+            <h4 class="preference-title">Can I start a thread with you?</h4>
+            <p class="preference-text">No need to ask permission to start threads with me, although I might not join immediately.</p>
+          </div>
+          
+          <div class="preference-item">
+            <h4 class="preference-title">Can I reach out to plot with you?</h4>
+            <p class="preference-text">I prefer to keep plotting in-character. Please refrain from contacting me for excessive out-of-character plotting. Asking for a thread is not considered excessive.</p>
+          </div>
+          
+          <div class="preference-item">
+            <h4 class="preference-title">Ping/Alert Preferences</h4>
+            <p class="preference-text">Please tag me if my character is mentioned or discussed — I'd like to know!</p>
+          </div>
+          
+          <div class="preference-item">
+            <h4 class="preference-title">Powerplay Preferences</h4>
+            <p class="preference-text">Your character shouldn't be acquainted with mine unless they've met in-character or heard about them in-character.</p>
+          </div>
+          
+          <div class="preference-item">
+            <h4 class="preference-title">Assumptions</h4>
+            <p class="preference-text">Do not make OOC assumptions about our characters' relationships without consulting me. Odds are, I can't tell you for a fact what someone will think until it happens.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // close overlay and restore scrolling
+  document.getElementById('closeAbbyOverlay').addEventListener('click', function () {
+    var overlay = document.getElementById('abbyOverlay');
+    if (overlay) overlay.style.display = 'none';
+    document.documentElement.style.overflow = '';
+  });
+</script>
+</body>
+</html>
